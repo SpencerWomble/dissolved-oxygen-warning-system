@@ -1,0 +1,11 @@
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Data
+data/*.csv
+data/*.xlsx
+data/*.rds
+data/PAIS_Bird_cont_wq_data.csv
+data/PAIS_Bird_full_dataset.csv
